@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">AAA 3D Studio</string>
+    <string name="project_scene_default">Sahna_01</string>
+    <string name="action_add_glb">+ .GLB Model</string>
+    <string name="action_add_primitive">+ Primitiv</string>
+    <string name="action_ai_bridge">AI Ko\u2018prik</string>
+    <string name="action_script">Skript</string>
+    <string name="action_project">Loyiha</string>
+    <string name="action_play">Sinov</string>
+    <string name="action_stop">To\u2018xtatish</string>
+    <string name="tab_scene_tree">Sahna</string>
+    <string name="tab_inspector">Inspektor</string>
+    <string name="tab_environment">Muhit</string>
+    <string name="tab_console">Konsol</string>
+    <string name="inspector_empty">Obyektni tanlang (Sahna daraxtidan)</string>
+    <string name="section_transform">Transformatsiya</string>
+    <string name="section_physics">Fizika va To\u2018qnashuv</string>
+    <string name="label_position">Joylashuv (Position)</string>
+    <string name="label_rotation">Burilish (Rotation)</string>
+    <string name="label_scale">Masshtab (Scale)</string>
+    <string name="label_gravity">Gravitatsiya (9.81 m/s\u00b2)</string>
+    <string name="label_static_body">Statik jism (qo\u2018zg\u2018almas)</string>
+    <string name="label_mass">Massa (kg)</string>
+    <string name="label_friction">Ishqalanish (Friction)</string>
+    <string name="label_restitution">Sakrash (Restitution)</string>
+    <string name="label_collision">To\u2018qnashuv qutisi (Collider)</string>
+    <string name="cd_reset_camera">Kamerani tiklash</string>
+    <string name="cd_toggle_grid">Zamin to\u2018rini yoqish/o\u2018chirish</string>
+    <string name="cd_toggle_panel">Panelni yig\u2018ish/ochish</string>
+    <string name="cd_toggle_visibility">Ko\u2018rinishni almashtirish</string>
+    <string name="cd_delete_object">Obyektni o\u2018chirish</string>
+    <string name="cd_reset_transform">Transformatsiyani tiklash</string>
+</resources>

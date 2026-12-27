@@ -1,0 +1,6 @@
+{
+  "name": "AAA 3D Studio",
+  "description": "Nativ Android 3D o'yin yaratuvchi studiya ilovasi — Google Filament PBR dvigateli, Jetpack Compose muharriri va Rhino JS skript tizimi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
